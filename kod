@@ -1,0 +1,211 @@
+Poniżej masz gotowe rozwiązania wszystkich zadań — każde oznaczone numerem.
+
+
+---
+
+1. Wyświetl wszystkie rekordy, uporządkowane względem wynagrodzenia malejąco
+
+SELECT *
+FROM pracownicy
+ORDER BY wynagrodzenie DESC;
+
+
+---
+
+2. Wyświetl wszystkich nauczycieli, uporządkowanych wg przedmiotu rosnąco
+
+SELECT *
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+ORDER BY przedmiot ASC;
+
+
+---
+
+3. Wyświetl nazwy wszystkich niepedagogicznych stanowisk
+
+(założenie: stanowiska różne od "nauczyciel")
+
+SELECT DISTINCT stanowisko
+FROM pracownicy
+WHERE stanowisko <> 'nauczyciel';
+
+
+---
+
+4. Imiona, nazwiska i przedmioty nauczycieli
+
+SELECT imie, nazwisko, przedmiot
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel';
+
+
+---
+
+5. Nauczyciele WF i informatyki z wynagrodzeniem > 6000
+
+SELECT imie, nazwisko, wynagrodzenie
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND przedmiot IN ('wychowanie fizyczne', 'informatyka')
+  AND wynagrodzenie > 6000;
+
+
+---
+
+6. Alfabetyczna lista przedmiotów
+
+SELECT DISTINCT przedmiot
+FROM pracownicy
+WHERE przedmiot IS NOT NULL
+ORDER BY przedmiot ASC;
+
+
+---
+
+7. Nauczyciele języków, nazwiska w odwrotnej kolejności
+
+(języki: polski, niemiecki, angielski)
+
+SELECT imie, nazwisko, przedmiot
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND przedmiot LIKE 'język%'
+ORDER BY nazwisko DESC;
+
+
+---
+
+8. Nauczyciele nie uczący języków
+
+SELECT imie, nazwisko, przedmiot
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND przedmiot NOT LIKE 'język%'
+ORDER BY przedmiot ASC;
+
+
+---
+
+9. Pracownicy z wysługą 350–1000, uporządkowani malejąco po wynagrodzeniu
+
+SELECT *
+FROM pracownicy
+WHERE wysluga > 350
+  AND wysluga < 1000
+ORDER BY wynagrodzenie DESC;
+
+
+---
+
+10. Nauczyciele, których nazwisko zaczyna się na A
+
+SELECT *
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND nazwisko LIKE 'A%';
+
+
+---
+
+11. Pracownicy, których nazwisko NIE zaczyna się na "M"
+
+SELECT *
+FROM pracownicy
+WHERE nazwisko NOT LIKE 'M%'
+ORDER BY nazwisko ASC;
+
+
+---
+
+12. Pracownicy z wynagrodzeniem 2500–5000, malejąco
+
+SELECT *
+FROM pracownicy
+WHERE wynagrodzenie BETWEEN 2500 AND 5000
+ORDER BY wynagrodzenie DESC;
+
+
+---
+
+13. Zarabiają <3000 lub >5000 i nie uczą niemieckiego
+
+SELECT imie, nazwisko
+FROM pracownicy
+WHERE (wynagrodzenie < 3000 OR wynagrodzenie > 5000)
+  AND (przedmiot <> 'język niemiecki' OR przedmiot IS NULL);
+
+
+---
+
+14. Nauczyciele zarabiający < 5000
+
+SELECT imie, nazwisko
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND wynagrodzenie < 5000;
+
+
+---
+
+15. Nauczyciele z wynagrodzeniem > 5000 i wysługa ≤ 500
+
+SELECT imie, nazwisko
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND wynagrodzenie > 5000
+  AND wysluga <= 500;
+
+
+---
+
+16. Dane niepedagogicznych pracowników, rosnąco po dodatku
+
+SELECT *
+FROM pracownicy
+WHERE stanowisko <> 'nauczyciel'
+ORDER BY dodatek ASC;
+
+
+---
+
+17. Imię, nazwisko oraz suma wynagrodzenia+wysługi+dodatku jako "przychody"
+
+SELECT imie, nazwisko,
+       (wynagrodzenie + wysluga + dodatek) AS przychody
+FROM pracownicy;
+
+
+---
+
+18. Przychody nauczycieli WF, od najmniej zarabiającego
+
+SELECT imie, nazwisko,
+       (wynagrodzenie + wysluga + dodatek) AS przychody
+FROM pracownicy
+WHERE stanowisko = 'nauczyciel'
+  AND przedmiot = 'wychowanie fizyczne'
+ORDER BY przychody ASC;
+
+
+---
+
+19. Niepowtarzające się nazwy przedmiotów
+
+SELECT DISTINCT przedmiot
+FROM pracownicy
+WHERE przedmiot IS NOT NULL;
+
+
+---
+
+20. Stanowiska, które NIE zaczynają się na K
+
+SELECT DISTINCT stanowisko
+FROM pracownicy
+WHERE stanowisko NOT LIKE 'K%';
+
+
+---
+
+Jeśli chcesz, mogę też przygotować wersję w jednym pliku, omówić każde zapytanie, albo zrobić zadania dodatkowe.
