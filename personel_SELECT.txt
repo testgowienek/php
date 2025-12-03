@@ -1,0 +1,21 @@
+1. Wyświetl wszystkie rekordy ze wszystkimi kolumnami w tabeli uporządkuj wyniki względem wynagrodzenia malejąco
+2. Wyświetl wszystkich nauczycieli w bazie wyniki uporządkuj wzgledem nauczanego przedmiotu rosnąco
+3. Wyświetl nazwy wszystkich niepedagogicznych stanowisk w szkole.
+4. Wyświetl imiona, nazwiska i nauczane przedmioty wszystkich nauczycieli w szkole
+5. Wyświetl imiona, nazwiska i wynagrodzenia wszystkich nauczycieli wycowania fizycznego i informatytki, którzy zarabiają powyżej 6000PLN.
+6. Wyświetl uporządkowaną alfabetycznie listę przedmiotów.
+7. Wyświetl imiona, nazwiska i nauczane przedmioty wszystkich nauczycieli języków, wyniki uporządkuj względem nazwisk w porządku odwrotnym do alfabetycznego.
+8. Wyświetl imiona, nazwiska i nauczane przedmioty wszystkich nauczycieli nie uczących języków, wyniki uporządkuj względem przedmiotów w porządku alfabetycznym.
+9. Wyświetl komplet informacji o pracownikach szkoły o wysłudze mniejszej niż 1000 PLN, ale większej 350PLN, uporządkuj malejąco względem wynagrodzenia
+10. Wyświetl wszystkich nauczycieli, których nazwisko zaczynana się na literę "A"
+11. Wyświetl wszystkich pracowników szkoły, których nazwisko NIE ZACZYNA się na "M", wyniki uporządkuj alfabetycznie po nazwisku. 
+12. Wyświetl wszystkich pracowników szkoły z wynagrodzeniem pomiędzy 2500 a 5000 PLN, uporządkuj malejąco po dochodach
+13. Wyświetl imiona i nazwiska osób, które zarabiają mniej niż 3000 PLN lub więcej  niż 5000PLN i nie uczą języka niemieckiego.
+14. Wyświetl imiona i nazwiska nauczycieli, którzy zarabiają mniej niż 5000 PLN.
+15. Wyświetl imiona i nazwiska nauczycieli, którzy zarabiają powyżej 5000 PLN, a ich wysługa nie przekracza 500PLN
+16. Wyświetl wszystkie dane o niepedagogicznych pracownnikach szkoły, wyniki uprządkuj względem dodatku rosnąco.
+17. Wyświetl imiona, nazwiska oraz sumę wynagrodzenia, wysługi oraz dodatku (pod nazwą kolumny "przychody") wszystkich pracowników szkoły
+18. Wyświetl imiona, nazwiska oraz sumę wynagrodzenia, wysługi oraz dodatku (pod nazwą kolumny "przychody") dla nauczycieli WF - uporządkuj od najsłabiej zarabiającego. 
+19. Wyświetl tylko niepowatarzające się nazwy przedmiotów.
+20. Wyświetl nazwy stanowisk, które nie zaczynają się na literę K.
+  
